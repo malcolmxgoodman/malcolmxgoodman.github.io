@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malcolm X. Goodman — Filmmaker</title>
+<meta name="description" content="Malcolm Xavier Goodman: San Francisco–born writer, director, editor and cinematographer.">
+<meta property="og:title" content="Malcolm X. Goodman — Filmmaker">
+<meta property="og:image" content="media/misc/portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a young filmmaker's reel: confident, raw, a little punk
+   IDEA   a 35mm contact sheet and a clapperboard: every project is a slate you roll
+   PICTURE his own on-set triptych up top, then a film strip of his photographs
+   COLOUR darkroom black, paper white, safelight red as the one accent
+   TYPE   Big Shoulders Display (marquee lettering) + Archivo for reading */
+:root{--bg:#0d0c0b;--panel:#171513;--line:#2b2724;--ink:#f2ede6;--dim:#a39b91;--red:#e23b2e;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:900;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,72px)}
+h3{font-size:24px;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px);border-top:1px solid var(--line)}
+.lede{color:var(--dim);max-width:62ch;margin:14px 0 0}
+.sub{font-family:"Big Shoulders Display",sans-serif;font-weight:700;font-size:30px;margin:48px 0 0}
+
+nav{position:sticky;top:0;z-index:20;background:rgba(13,12,11,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.mark{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:24px;text-decoration:none;margin-right:auto}
+.mark b{color:var(--red)}
+nav ul{display:flex;gap:4px 20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--dim);font-weight:500;padding:8px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+
+.hero{padding:clamp(40px,6vw,80px) max(5vw,16px) 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(56px,8.4vw,136px);line-height:.88;letter-spacing:-.01em}
+.hero h1 span{color:var(--red)}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.roles li{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;color:var(--dim)}
+.hero p{font-size:18px;margin:22px 0 0;max-width:50ch}
+.hero-pic{position:relative}
+.hero-pic img{width:100%;border-radius:4px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+.hero-pic figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:3px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:4px;background:var(--red);color:#fff;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--dim)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+.strip{margin-top:clamp(36px,5vw,64px);background:#050505;padding:22px 0;position:relative;overflow:hidden}
+.strip::before,.strip::after{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,transparent 0 10px,#d9d2c7 10px 22px,transparent 22px 34px);opacity:.85;z-index:1}
+.strip::before{top:6px}.strip::after{bottom:6px}
+.reel{display:flex;gap:10px;width:max-content;animation:roll 90s linear infinite}
+.reel img{height:clamp(140px,20vw,240px);width:auto;aspect-ratio:3/2;object-fit:cover}
+.strip:hover .reel{animation-play-state:paused}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.reel{animation:none}}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 32px}
+.tab{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--dim);font:inherit;font-weight:500;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:32px 24px}
+.film h3{margin-top:12px}
+.film .cr{color:var(--dim);font-size:14px;margin:4px 0 0}
+.film .note{font-size:15px;margin:8px 0 0}
+.slate{position:relative;aspect-ratio:16/9;width:100%;border:0;border-radius:4px;cursor:pointer;color:var(--ink);font:inherit;text-align:left;padding:18px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#221f1c,#100f0e);overflow:hidden;isolation:isolate}
+.slate::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(115deg,#f2ede6 0 16px,#0d0c0b 16px 32px);opacity:.9;z-index:1}
+.slate .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;filter:brightness(.45);transition:filter .4s,transform .6s}
+.slate:hover .bg{filter:brightness(.6);transform:scale(1.03)}
+.slate .t{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:clamp(22px,3vw,30px);line-height:1;margin-top:14px;max-width:85%;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.slate .row{display:flex;justify-content:space-between;align-items:center;color:#d6cfc6;font-size:13px}
+.slate .play{width:52px;height:52px;border-radius:50%;background:var(--red);display:grid;place-items:center;transition:transform .2s;flex:none}
+.slate:hover .play{transform:scale(1.08)}
+.slate.off{cursor:default}.slate.off .play{background:rgba(255,255,255,.18);font-size:10px;font-weight:700}
+.films .cat{grid-column:1/-1;font-size:clamp(30px,3.6vw,44px);font-weight:900;margin:28px 0 -8px;padding-top:24px;border-top:1px solid var(--line)}
+.films .cat:first-child{margin-top:0;border-top:0;padding-top:0}
+.films .grp{grid-column:1/-1;color:var(--red);font-weight:700;font-size:15px;margin:10px 0 -14px}
+.slate.has-th .t{display:none}
+.slate.has-th .row{margin-top:auto}
+.slate.has-th .bg{filter:brightness(.88)}
+.slate.has-th:hover .bg{filter:brightness(1)}
+.slate.title-card{background:radial-gradient(120% 90% at 20% 10%,#3a1512 0%,#1a0d0b 45%,#0d0c0b 100%)}
+.slate.title-card::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);pointer-events:none}
+.slate.title-card .t{font-size:clamp(24px,2.8vw,34px);color:#f2ede6;margin-top:18px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.frame video{object-fit:contain;background:#000}
+.slate .bg.blur{filter:blur(18px) brightness(.55)!important;transform:scale(1.15)!important}
+.slate .fg{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto;z-index:-1;box-shadow:0 0 40px rgba(0,0,0,.6)}
+.film .note a{text-decoration-color:var(--red);text-underline-offset:3px}
+.frame{aspect-ratio:16/9;width:100%;border-radius:4px;overflow:hidden;background:#000}
+.frame iframe,.frame video{width:100%;height:100%;border:0;display:block}
+
+.series-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px;margin-top:32px}
+.series{position:relative;border:0;padding:0;background:var(--panel);border-radius:4px;overflow:hidden;cursor:pointer;color:var(--ink);text-align:left;font:inherit;aspect-ratio:4/5}
+.series img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .5s;filter:brightness(.82)}
+.series:hover img{transform:scale(1.04);filter:brightness(1)}
+.series span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;line-height:1.25}
+.series small{display:block;font-weight:400;color:var(--dim);font-size:13px}
+.wide .series{aspect-ratio:1}
+
+.scripts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:20px;margin-top:32px}
+.script{background:var(--panel);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.script img{aspect-ratio:16/9;object-fit:cover;width:100%;background:#000}
+.script .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.script b{font-family:"Big Shoulders Display",sans-serif;font-size:28px;line-height:1.05}
+.script em{font-style:normal;color:var(--dim);font-size:14px}
+.script p{margin:0;font-size:15px}
+.script .ep{font-size:13px;font-weight:700;color:var(--red);margin-top:6px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.links a{min-height:40px;font-size:14px;padding:0 14px}
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:20px;margin-top:20px}
+.doc{background:var(--panel);border-radius:4px;overflow:hidden}
+.doc img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.doc ul{list-style:none;margin:0;padding:6px 18px 14px}
+.doc li{border-top:1px solid var(--line)}
+.doc li:first-child{border-top:0}
+.doc li a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;text-decoration:none;font-weight:500}
+.doc li a span:last-child{color:var(--red);flex:none}
+.doc li a:hover{color:var(--red)}
+.doc h3{padding:16px 18px 0}
+
+.award{display:inline-flex;align-items:center;gap:10px;margin-top:18px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border-bottom:1px solid var(--line);padding:4px 0}
+.award b{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(226,59,46,.22);flex:none}
+.award:hover{border-color:var(--red)}
+.pitch{background:linear-gradient(180deg,#140b09 0%,var(--bg) 70%)}
+.kicker{color:var(--red);font-weight:700;margin:0 0 10px}
+.meta{color:var(--ink);font-weight:500;margin:14px 0 0}
+.deck-wrap{margin-top:32px}
+.deck{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+.deck::-webkit-scrollbar{display:none}
+.deck button{flex:0 0 min(100%,900px);scroll-snap-align:start;aspect-ratio:16/9;padding:0;border:0;border-radius:4px;overflow:hidden;cursor:zoom-in;background:#000}
+.deck img{width:100%;height:100%;object-fit:cover}
+.deck-nav{display:flex;align-items:center;gap:14px;margin-top:14px}
+.pitch-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:40px}
+.pitch-grid h3{font-size:30px;margin-bottom:12px}
+.pitch-grid p{margin:0 0 14px;max-width:58ch}
+.team{color:var(--dim);font-size:15px}
+.rollout{list-style:none;margin:0;padding:0}
+.rollout li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.rollout li:first-child{border-top:0;padding-top:0}
+.rollout span{color:var(--red);font-weight:700;white-space:nowrap}
+.rollout b{display:block;font-weight:700}
+.rollout div{color:var(--dim)}
+.rollout div b{color:var(--ink)}
+@media(max-width:820px){.pitch-grid{grid-template-columns:minmax(0,1fr)}}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about p{font-size:18px;margin:0 0 16px;max-width:58ch}
+.contact a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;font-family:"Big Shoulders Display",sans-serif;font-weight:700;font-size:clamp(28px,4vw,44px)}
+.contact a:hover{color:var(--red)}
+footer{padding:28px max(5vw,16px);color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#050505;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:14px max(4vw,16px);gap:12px}
+.lb-top h3{font-size:28px}
+.lb-count{color:var(--dim);font-size:14px}
+.lb-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:calc(100dvh - 150px);scrollbar-width:none}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-track{overflow-y:hidden;overscroll-behavior:contain}
+.lb-track figure{flex:0 0 100%;height:100%;scroll-snap-align:center;margin:0;padding:0 max(4vw,16px);overflow:hidden}
+.lb-track img{width:100%;height:100%;object-fit:contain;max-width:none}
+.lb-nav{display:flex;justify-content:center;align-items:center;gap:16px;padding:12px;flex-wrap:wrap}
+.zoom{display:inline-flex;align-items:center;gap:8px;padding:0 8px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+#zPct{min-width:44px;text-align:center;color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+.ico:disabled{opacity:.35;cursor:default}
+.lb-track img{cursor:zoom-in;transform-origin:50% 50%;touch-action:pan-x;user-select:none;-webkit-user-drag:none}
+.lb-track.zoomed{overflow-x:hidden;scroll-snap-type:none}
+.lb-track.zoomed img.on{cursor:grab;touch-action:none}
+.lb-track.zoomed img.on.drag{cursor:grabbing}
+.lb-track img.anim{transition:transform .25s ease}
+.ico{min-width:48px;min-height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.ico:hover{border-color:var(--dim)}
+
+@media(max-width:820px){.hero-grid,.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav ul{gap:0 16px;font-size:15px}.hero h1{font-size:clamp(56px,18vw,96px)}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Malcolm X. Goodman<b>.</b></a>
+    <ul>
+      <li><a href="#film">Film</a></li>
+      <li><a href="#pitch">Sinners Pitch</a></li>
+      <li><a href="#photography">Photography</a></li>
+      <li><a href="#writing">Writing</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Malcolm X.<br>Goodman<span>.</span></h1>
+      <ul class="roles"><li>Writer</li><li>Director</li><li>Editor</li><li>Cinematographer</li></ul>
+      <a class="award" href="#pitch"><b></b>Winning campaign · Warner Bros. Discovery <i>Sinners</i> Creative Workshop 2025</a>
+      <p>San Francisco–born filmmaker and lifelong storyteller. UC Berkeley Film &amp; Media, class of 2026. Working every stage of visual storytelling, on the way to writing and directing original features.</p>
+      <div class="cta">
+        <a class="btn" href="#film">Watch the work</a>
+        <a class="btn ghost" href="#writing">Read the scripts</a>
+      </div>
+    </div>
+    <figure class="hero-pic" style="margin:0">
+      <img id="heroImg" alt="Malcolm on set: holding a slate, behind the camera, and looking up between takes">
+    </figure>
+  </div>
+  <div class="strip" aria-hidden="true"><div class="reel" id="reel"></div></div>
+</header>
+
+<main>
+<section class="band" id="film">
+  <div class="wrap">
+    <h2>Film</h2>
+    <p class="lede">Commercial and client work, narrative shorts and experimental films, from directing and writing to editing, camera and set crew.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="films" id="films"></div>
+  </div>
+</section>
+
+<section class="band pitch" id="pitch">
+  <div class="wrap">
+    <p class="kicker">Winning campaign</p>
+    <h2><i>Sinners</i>: the Team Moonlit campus campaign</h2>
+    <p class="meta">Workshop Fellow · Warner Bros. Discovery 2025 <i>Sinners</i> Creative Workshop · Atlanta, GA · April 2025</p>
+    <p class="lede">One of 16 fellows selected to build a marketing campaign for Ryan Coogler’s <i>Sinners</i>. Our team’s campaign won and was presented to executives from Warner Bros. and Proximity Media.</p>
+    <div class="deck-wrap">
+      <div class="deck" id="deck" tabindex="0" aria-label="Pitch deck slides"></div>
+      <div class="deck-nav"><button class="ico" id="dkP" aria-label="Previous slide">←</button><span id="dkC" class="lb-count">1 / 17</span><button class="ico" id="dkN" aria-label="Next slide">→</button></div>
+    </div>
+    <div class="pitch-grid">
+      <div>
+        <h3>My role</h3>
+        <p>Graphic designer and lead idea contributor for a campus-wide activation across the Atlanta University Center: PR packages, pop-ups, a guest lecture and a closing fashion show. The idea was to bind past and present, connecting students with the history behind the film.</p>
+        <p class="team">Team Moonlit: Malcolm Goodman, graphic design · Baylor Harris, marketing · Reginis Kelley, communications</p>
+        <a class="btn" href="docs/Sinners-Pitch-Deck-Team-Moonlit.pdf" target="_blank" rel="noopener">View the full deck (PDF) ↗</a>
+      </div>
+      <div>
+        <h3>The rollout</h3>
+        <ol class="rollout">
+          <li><span>Apr 7</span><div><b>PR packages</b>Character items and merch to build the first buzz.</div></li>
+          <li><span>Apr 8–10</span><div><b>Campus pop-ups</b>A spades competition, a bleach-tee painting event and tabling.</div></li>
+          <li><span>Apr 11</span><div><b>Campus lecture</b><i>Echoes of Elegance: African American Fashion &amp; Music</i>.</div></li>
+          <li><span>Apr 12</span><div><b>Moonlit Juke Fashion Show</b>The closing event on the Morehouse campus green.</div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="photography">
+  <div class="wrap">
+    <h2>Photography</h2>
+    <p class="lede">Concerts, campus, film stock, drones and friends. Open a series to look through it.</p>
+    <div class="series-grid" id="photos"></div>
+  </div>
+</section>
+
+<section class="band" id="writing">
+  <div class="wrap">
+    <h2>Writing &amp; Pre-Production</h2>
+    <p class="lede">Screenplays, plus the lookbooks, storyboards and shot lists that get them to set. Every document opens as a PDF.</p>
+    <h3 class="sub">Screenplays</h3>
+    <div class="scripts" id="scripts"></div>
+    <h3 class="sub">Pre-production</h3>
+    <div class="docs" id="prep"></div>
+  </div>
+</section>
+
+<section class="band" id="design">
+  <div class="wrap">
+    <h2>Visual Art &amp; Design</h2>
+    <p class="lede">Logos, posters, clothing, type and graphic work, including the STRAY clothing line.</p>
+    <div class="series-grid wide" id="designs"></div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p style="margin-top:20px">My name is Malcolm Xavier Goodman. I'm a San Francisco–born filmmaker whose craft spans writing, directing, editing, cinematography and more. I graduated from UC Berkeley's Film &amp; Media program in 2026 at 19.</p>
+      <p>I come into the industry hands-on, working every stage of production and post. The goal is to write and direct original feature films.</p>
+    </div>
+    <div class="contact">
+      <a href="https://www.instagram.com/malcolm.films/">Instagram <span>↗</span></a>
+      <a href="https://www.linkedin.com/in/malcolm-goodman/">LinkedIn <span>↗</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Malcolm Xavier Goodman</div></footer>
+
+<dialog id="lb" aria-label="Gallery">
+  <div class="lb-top"><div><h3 id="lbT"></h3><div class="lb-count" id="lbC"></div></div><button class="ico" id="lbX" aria-label="Close">✕</button></div>
+  <div class="lb-track" id="lbTrack"></div>
+  <div class="lb-nav"><button class="ico" id="lbP" aria-label="Previous">←</button><span class="zoom"><button class="ico" id="zOut" aria-label="Zoom out">−</button><span id="zPct" aria-live="polite">Fit</span><button class="ico" id="zIn" aria-label="Zoom in">+</button></span><button class="ico" id="lbN" aria-label="Next">→</button></div>
+</dialog>
+
+<script>
+const DATA={"photos":[{"name":"CONCERTS","slug":"concerts","items":[{"f":"media/concerts/00.jpg","t":"media/concerts/t/00.jpg","w":2000,"h":1410},{"f":"media/concerts/01.jpg","t":"media/concerts/t/01.jpg","w":1410,"h":2000},{"f":"media/concerts/02.jpg","t":"media/concerts/t/02.jpg","w":1662,"h":1662},{"f":"media/concerts/03.jpg","t":"media/concerts/t/03.jpg","w":2000,"h":2000},{"f":"media/concerts/04.jpg","t":"media/concerts/t/04.jpg","w":1410,"h":2000},{"f":"media/concerts/05.jpg","t":"media/concerts/t/05.jpg","w":2000,"h":1410},{"f":"media/concerts/06.jpg","t":"media/concerts/t/06.jpg","w":1410,"h":2000},{"f":"media/concerts/07.jpg","t":"media/concerts/t/07.jpg","w":1333,"h":2000},{"f":"media/concerts/08.jpg","t":"media/concerts/t/08.jpg","w":1177,"h":2000},{"f":"media/concerts/09.jpg","t":"media/concerts/t/09.jpg","w":1500,"h":2000},{"f":"media/concerts/10.jpg","t":"media/concerts/t/10.jpg","w":1500,"h":2000},{"f":"media/concerts/11.jpg","t":"media/concerts/t/11.jpg","w":1500,"h":2000}]},{"name":"BEACH DAY","slug":"beach-day","items":[{"f":"media/beach-day/00.jpg","t":"media/beach-day/t/00.jpg","w":1024,"h":1453},{"f":"media/beach-day/01.jpg","t":"media/beach-day/t/01.jpg","w":1024,"h":1453},{"f":"media/beach-day/02.jpg","t":"media/beach-day/t/02.jpg","w":1024,"h":1453},{"f":"media/beach-day/03.jpg","t":"media/beach-day/t/03.jpg","w":1024,"h":1453},{"f":"media/beach-day/04.jpg","t":"media/beach-day/t/04.jpg","w":1304,"h":1023}]},{"name":"EXPERIMENTS IN AN APRIL","slug":"experiments-in-an-april","items":[{"f":"media/experiments-in-an-april/00.jpg","t":"media/experiments-in-an-april/t/00.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/01.jpg","t":"media/experiments-in-an-april/t/01.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/02.jpg","t":"media/experiments-in-an-april/t/02.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/03.jpg","t":"media/experiments-in-an-april/t/03.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/04.jpg","t":"media/experiments-in-an-april/t/04.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/05.jpg","t":"media/experiments-in-an-april/t/05.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/06.jpg","t":"media/experiments-in-an-april/t/06.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/07.jpg","t":"media/experiments-in-an-april/t/07.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/08.jpg","t":"media/experiments-in-an-april/t/08.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/09.jpg","t":"media/experiments-in-an-april/t/09.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/10.jpg","t":"media/experiments-in-an-april/t/10.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/11.jpg","t":"media/experiments-in-an-april/t/11.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/12.jpg","t":"media/experiments-in-an-april/t/12.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/13.jpg","t":"media/experiments-in-an-april/t/13.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/14.jpg","t":"media/experiments-in-an-april/t/14.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/15.jpg","t":"media/experiments-in-an-april/t/15.jpg","w":1920,"h":1080},{"f":"media/experiments-in-an-april/16.jpg","t":"media/experiments-in-an-april/t/16.jpg","w":1206,"h":593},{"f":"media/experiments-in-an-april/17.jpg","t":"media/experiments-in-an-april/t/17.jpg","w":1206,"h":573},{"f":"media/experiments-in-an-april/18.jpg","t":"media/experiments-in-an-april/t/18.jpg","w":1206,"h":583},{"f":"media/experiments-in-an-april/19.jpg","t":"media/experiments-in-an-april/t/19.jpg","w":1206,"h":595},{"f":"media/experiments-in-an-april/20.jpg","t":"media/experiments-in-an-april/t/20.jpg","w":1206,"h":595}]},{"name":"SUMMER 2025","slug":"summer-2025","items":[{"f":"media/summer-2025/00.jpg","t":"media/summer-2025/t/00.jpg","w":1500,"h":2000},{"f":"media/summer-2025/01.jpg","t":"media/summer-2025/t/01.jpg","w":1802,"h":1802},{"f":"media/summer-2025/02.jpg","t":"media/summer-2025/t/02.jpg","w":984,"h":984},{"f":"media/summer-2025/03.jpg","t":"media/summer-2025/t/03.jpg","w":2000,"h":2000},{"f":"media/summer-2025/04.jpg","t":"media/summer-2025/t/04.jpg","w":1918,"h":2000},{"f":"media/summer-2025/05.jpg","t":"media/summer-2025/t/05.jpg","w":2000,"h":2000},{"f":"media/summer-2025/06.jpg","t":"media/summer-2025/t/06.jpg","w":2000,"h":2000}]},{"name":"MALCOLM & CO","slug":"malcolm-and-co","items":[{"f":"media/malcolm-and-co/00.jpg","t":"media/malcolm-and-co/t/00.jpg","w":2000,"h":2000},{"f":"media/malcolm-and-co/01.jpg","t":"media/malcolm-and-co/t/01.jpg","w":1979,"h":1979},{"f":"media/malcolm-and-co/02.jpg","t":"media/malcolm-and-co/t/02.jpg","w":1024,"h":1453},{"f":"media/malcolm-and-co/03.jpg","t":"media/malcolm-and-co/t/03.jpg","w":1453,"h":1024},{"f":"media/malcolm-and-co/04.jpg","t":"media/malcolm-and-co/t/04.jpg","w":2000,"h":1155},{"f":"media/malcolm-and-co/05.jpg","t":"media/malcolm-and-co/t/05.jpg","w":2000,"h":1449},{"f":"media/malcolm-and-co/06.jpg","t":"media/malcolm-and-co/t/06.jpg","w":2000,"h":1333},{"f":"media/malcolm-and-co/07.jpg","t":"media/malcolm-and-co/t/07.jpg","w":1024,"h":1453},{"f":"media/malcolm-and-co/08.jpg","t":"media/malcolm-and-co/t/08.jpg","w":1453,"h":1024},{"f":"media/malcolm-and-co/09.jpg","t":"media/malcolm-and-co/t/09.jpg","w":1410,"h":2000},{"f":"media/malcolm-and-co/10.jpg","t":"media/malcolm-and-co/t/10.jpg","w":1410,"h":2000}]},{"name":"MOREHOUSE","slug":"morehouse","items":[{"f":"media/morehouse/00.jpg","t":"media/morehouse/t/00.jpg","w":2000,"h":1125},{"f":"media/morehouse/01.jpg","t":"media/morehouse/t/01.jpg","w":2000,"h":1125},{"f":"media/morehouse/02.jpg","t":"media/morehouse/t/02.jpg","w":2000,"h":1125},{"f":"media/morehouse/03.jpg","t":"media/morehouse/t/03.jpg","w":2000,"h":1125},{"f":"media/morehouse/04.jpg","t":"media/morehouse/t/04.jpg","w":2000,"h":1125},{"f":"media/morehouse/05.jpg","t":"media/morehouse/t/05.jpg","w":2000,"h":1125},{"f":"media/morehouse/06.jpg","t":"media/morehouse/t/06.jpg","w":2000,"h":1125}]},{"name":"ALONZO HERNDON STADIUM","slug":"alonzo-herndon-stadium","items":[{"f":"media/alonzo-herndon-stadium/00.jpg","t":"media/alonzo-herndon-stadium/t/00.jpg","w":2000,"h":1408},{"f":"media/alonzo-herndon-stadium/01.jpg","t":"media/alonzo-herndon-stadium/t/01.jpg","w":2000,"h":1443},{"f":"media/alonzo-herndon-stadium/02.jpg","t":"media/alonzo-herndon-stadium/t/02.jpg","w":2000,"h":1433},{"f":"media/alonzo-herndon-stadium/03.jpg","t":"media/alonzo-herndon-stadium/t/03.jpg","w":2000,"h":1425},{"f":"media/alonzo-herndon-stadium/04.jpg","t":"media/alonzo-herndon-stadium/t/04.jpg","w":1406,"h":2000},{"f":"media/alonzo-herndon-stadium/05.jpg","t":"media/alonzo-herndon-stadium/t/05.jpg","w":1373,"h":2000},{"f":"media/alonzo-herndon-stadium/06.jpg","t":"media/alonzo-herndon-stadium/t/06.jpg","w":2000,"h":1347}]},{"name":"AROUND THE PEACH PIT","slug":"around-the-peach-pit","items":[{"f":"media/around-the-peach-pit/00.jpg","t":"media/around-the-peach-pit/t/00.jpg","w":2000,"h":1410},{"f":"media/around-the-peach-pit/01.jpg","t":"media/around-the-peach-pit/t/01.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/02.jpg","t":"media/around-the-peach-pit/t/02.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/03.jpg","t":"media/around-the-peach-pit/t/03.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/04.jpg","t":"media/around-the-peach-pit/t/04.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/05.jpg","t":"media/around-the-peach-pit/t/05.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/06.jpg","t":"media/around-the-peach-pit/t/06.jpg","w":2000,"h":1410},{"f":"media/around-the-peach-pit/07.jpg","t":"media/around-the-peach-pit/t/07.jpg","w":2000,"h":2000},{"f":"media/around-the-peach-pit/08.jpg","t":"media/around-the-peach-pit/t/08.jpg","w":2000,"h":2000},{"f":"media/around-the-peach-pit/09.jpg","t":"media/around-the-peach-pit/t/09.jpg","w":2000,"h":1435},{"f":"media/around-the-peach-pit/10.jpg","t":"media/around-the-peach-pit/t/10.jpg","w":1156,"h":2000},{"f":"media/around-the-peach-pit/11.jpg","t":"media/around-the-peach-pit/t/11.jpg","w":1500,"h":2000},{"f":"media/around-the-peach-pit/12.jpg","t":"media/around-the-peach-pit/t/12.jpg","w":2000,"h":2000},{"f":"media/around-the-peach-pit/13.jpg","t":"media/around-the-peach-pit/t/13.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/14.jpg","t":"media/around-the-peach-pit/t/14.jpg","w":1410,"h":2000},{"f":"media/around-the-peach-pit/15.jpg","t":"media/around-the-peach-pit/t/15.jpg","w":2000,"h":1500}]},{"name":"“HORSE”","slug":"horse","items":[{"f":"media/horse/00.jpg","t":"media/horse/t/00.jpg","w":1139,"h":1529},{"f":"media/horse/01.jpg","t":"media/horse/t/01.jpg","w":1086,"h":540},{"f":"media/horse/02.jpg","t":"media/horse/t/02.jpg","w":1087,"h":555},{"f":"media/horse/03.jpg","t":"media/horse/t/03.jpg","w":631,"h":330},{"f":"media/horse/04.jpg","t":"media/horse/t/04.jpg","w":1205,"h":602},{"f":"media/horse/05.jpg","t":"media/horse/t/05.jpg","w":1205,"h":596},{"f":"media/horse/06.jpg","t":"media/horse/t/06.jpg","w":1205,"h":588}]},{"name":"MISCELLANEOUS","slug":"miscellaneous","items":[{"f":"media/miscellaneous/00.jpg","t":"media/miscellaneous/t/00.jpg","w":1329,"h":2000},{"f":"media/miscellaneous/01.jpg","t":"media/miscellaneous/t/01.jpg","w":1024,"h":1453},{"f":"media/miscellaneous/02.jpg","t":"media/miscellaneous/t/02.jpg","w":480,"h":240},{"f":"media/miscellaneous/03.jpg","t":"media/miscellaneous/t/03.jpg","w":480,"h":240},{"f":"media/miscellaneous/04.jpg","t":"media/miscellaneous/t/04.jpg","w":2000,"h":1125},{"f":"media/miscellaneous/05.jpg","t":"media/miscellaneous/t/05.jpg","w":2000,"h":1125}]},{"name":"EARTH DAY 2024","slug":"earth-day-2024","items":[{"f":"media/earth-day-2024/00.jpg","t":"media/earth-day-2024/t/00.jpg","w":2000,"h":2000}]},{"name":"OH, THE PLACES YOU’LL GO","slug":"oh-the-places-youll-go","items":[{"f":"media/oh-the-places-youll-go/00.jpg","t":"media/oh-the-places-youll-go/t/00.jpg","w":2000,"h":1333},{"f":"media/oh-the-places-youll-go/01.jpg","t":"media/oh-the-places-youll-go/t/01.jpg","w":562,"h":494},{"f":"media/oh-the-places-youll-go/02.jpg","t":"media/oh-the-places-youll-go/t/02.jpg","w":1453,"h":1024},{"f":"media/oh-the-places-youll-go/03.jpg","t":"media/oh-the-places-youll-go/t/03.jpg","w":1024,"h":1453},{"f":"media/oh-the-places-youll-go/04.jpg","t":"media/oh-the-places-youll-go/t/04.jpg","w":1024,"h":1453},{"f":"media/oh-the-places-youll-go/05.jpg","t":"media/oh-the-places-youll-go/t/05.jpg","w":1453,"h":1024}]},{"name":"“OUT BACK GETTING RIBS”","slug":"out-back-getting-ribs","items":[{"f":"media/out-back-getting-ribs/00.jpg","t":"media/out-back-getting-ribs/t/00.jpg","w":2000,"h":1326},{"f":"media/out-back-getting-ribs/01.jpg","t":"media/out-back-getting-ribs/t/01.jpg","w":2000,"h":1381},{"f":"media/out-back-getting-ribs/02.jpg","t":"media/out-back-getting-ribs/t/02.jpg","w":1169,"h":2000},{"f":"media/out-back-getting-ribs/03.jpg","t":"media/out-back-getting-ribs/t/03.jpg","w":1024,"h":1453},{"f":"media/out-back-getting-ribs/04.jpg","t":"media/out-back-getting-ribs/t/04.jpg","w":1316,"h":2000},{"f":"media/out-back-getting-ribs/05.jpg","t":"media/out-back-getting-ribs/t/05.jpg","w":1337,"h":2000}]},{"name":"COCO","slug":"coco","items":[{"f":"media/coco/00.jpg","t":"media/coco/t/00.jpg","w":1500,"h":2000},{"f":"media/coco/01.jpg","t":"media/coco/t/01.jpg","w":1500,"h":2000},{"f":"media/coco/02.jpg","t":"media/coco/t/02.jpg","w":1500,"h":2000},{"f":"media/coco/03.jpg","t":"media/coco/t/03.jpg","w":1500,"h":2000},{"f":"media/coco/04.jpg","t":"media/coco/t/04.jpg","w":1500,"h":2000},{"f":"media/coco/05.jpg","t":"media/coco/t/05.jpg","w":1500,"h":2000},{"f":"media/coco/06.jpg","t":"media/coco/t/06.jpg","w":1500,"h":2000},{"f":"media/coco/07.jpg","t":"media/coco/t/07.jpg","w":1500,"h":2000},{"f":"media/coco/08.jpg","t":"media/coco/t/08.jpg","w":2000,"h":1500},{"f":"media/coco/09.jpg","t":"media/coco/t/09.jpg","w":2000,"h":1500}]},{"name":"SALMA G PHOTOSHOOT","slug":"salma-g-photoshoot","items":[{"f":"media/salma-g-photoshoot/00.jpg","t":"media/salma-g-photoshoot/t/00.jpg","w":1500,"h":2000},{"f":"media/salma-g-photoshoot/01.jpg","t":"media/salma-g-photoshoot/t/01.jpg","w":1500,"h":2000},{"f":"media/salma-g-photoshoot/02.jpg","t":"media/salma-g-photoshoot/t/02.jpg","w":1500,"h":2000},{"f":"media/salma-g-photoshoot/03.jpg","t":"media/salma-g-photoshoot/t/03.jpg","w":1500,"h":2000},{"f":"media/salma-g-photoshoot/04.jpg","t":"media/salma-g-photoshoot/t/04.jpg","w":1500,"h":2000},{"f":"media/salma-g-photoshoot/05.jpg","t":"media/salma-g-photoshoot/t/05.jpg","w":1500,"h":2000}]},{"name":"Stills","slug":"stills","items":[{"f":"media/stills/00.jpg","t":"media/stills/t/00.jpg","w":1920,"h":919},{"f":"media/stills/01.jpg","t":"media/stills/t/01.jpg","w":1170,"h":643},{"f":"media/stills/02.jpg","t":"media/stills/t/02.jpg","w":1169,"h":640},{"f":"media/stills/03.jpg","t":"media/stills/t/03.jpg","w":1170,"h":650},{"f":"media/stills/04.jpg","t":"media/stills/t/04.jpg","w":2000,"h":1130},{"f":"media/stills/05.jpg","t":"media/stills/t/05.jpg","w":1170,"h":633},{"f":"media/stills/06.jpg","t":"media/stills/t/06.jpg","w":1920,"h":1080},{"f":"media/stills/07.jpg","t":"media/stills/t/07.jpg","w":1920,"h":1080}]},{"name":"HEAT","slug":"heat","items":[{"f":"media/heat/00.jpg","t":"media/heat/t/00.jpg","w":2000,"h":1333},{"f":"media/heat/01.jpg","t":"media/heat/t/01.jpg","w":2000,"h":1333},{"f":"media/heat/02.jpg","t":"media/heat/t/02.jpg","w":2000,"h":1333},{"f":"media/heat/03.jpg","t":"media/heat/t/03.jpg","w":1333,"h":2000},{"f":"media/heat/04.jpg","t":"media/heat/t/04.jpg","w":1377,"h":2000},{"f":"media/heat/05.jpg","t":"media/heat/t/05.jpg","w":2000,"h":1334}]},{"name":"FLYIN’ THRU","slug":"flyin-thru","items":[{"f":"media/flyin-thru/00.jpg","t":"media/flyin-thru/t/00.jpg","w":1920,"h":1080},{"f":"media/flyin-thru/01.jpg","t":"media/flyin-thru/t/01.jpg","w":1920,"h":1080},{"f":"media/flyin-thru/02.jpg","t":"media/flyin-thru/t/02.jpg","w":1920,"h":1080},{"f":"media/flyin-thru/03.jpg","t":"media/flyin-thru/t/03.jpg","w":2000,"h":1125}]}],"designs":[{"name":"LOGOS","slug":"logos","items":[{"f":"media/logos/00.jpg","t":"media/logos/t/00.jpg","w":500,"h":500},{"f":"media/logos/01.jpg","t":"media/logos/t/01.jpg","w":1024,"h":1024},{"f":"media/logos/02.jpg","t":"media/logos/t/02.jpg","w":2000,"h":2000},{"f":"media/logos/03.jpg","t":"media/logos/t/03.jpg","w":500,"h":500},{"f":"media/logos/04.jpg","t":"media/logos/t/04.jpg","w":1865,"h":926},{"f":"media/logos/05.jpg","t":"media/logos/t/05.jpg","w":1920,"h":1200},{"f":"media/logos/06.jpg","t":"media/logos/t/06.jpg","w":1090,"h":1090},{"f":"media/logos/07.jpg","t":"media/logos/t/07.jpg","w":1920,"h":1200},{"f":"media/logos/08.jpg","t":"media/logos/t/08.jpg","w":512,"h":512}]},{"name":"POSTERS","slug":"posters","items":[{"f":"media/posters/00.jpg","t":"media/posters/t/00.jpg","w":1414,"h":2000},{"f":"media/posters/01.jpg","t":"media/posters/t/01.jpg","w":1391,"h":2000},{"f":"media/posters/02.jpg","t":"media/posters/t/02.jpg","w":1414,"h":2000},{"f":"media/posters/03.jpg","t":"media/posters/t/03.jpg","w":1414,"h":2000},{"f":"media/posters/04.jpg","t":"media/posters/t/04.jpg","w":1333,"h":2000},{"f":"media/posters/05.jpg","t":"media/posters/t/05.jpg","w":1100,"h":1700},{"f":"media/posters/06.jpg","t":"media/posters/t/06.jpg","w":1100,"h":1700},{"f":"media/posters/07.jpg","t":"media/posters/t/07.jpg","w":1100,"h":1700},{"f":"media/posters/08.jpg","t":"media/posters/t/08.jpg","w":1338,"h":2000},{"f":"media/posters/09.jpg","t":"media/posters/t/09.jpg","w":1100,"h":1700},{"f":"media/posters/10.jpg","t":"media/posters/t/10.jpg","w":1100,"h":1700}]},{"name":"CLOTHING","slug":"clothing","items":[{"f":"media/clothing/00.jpg","t":"media/clothing/t/00.jpg","w":2000,"h":2000},{"f":"media/clothing/01.jpg","t":"media/clothing/t/01.jpg","w":1561,"h":1561},{"f":"media/clothing/02.jpg","t":"media/clothing/t/02.jpg","w":2000,"h":2000},{"f":"media/clothing/03.jpg","t":"media/clothing/t/03.jpg","w":2000,"h":2000},{"f":"media/clothing/04.jpg","t":"media/clothing/t/04.jpg","w":2000,"h":2000},{"f":"media/clothing/05.jpg","t":"media/clothing/t/05.jpg","w":2000,"h":2000},{"f":"media/clothing/06.jpg","t":"media/clothing/t/06.jpg","w":2000,"h":2000},{"f":"media/clothing/07.jpg","t":"media/clothing/t/07.jpg","w":2000,"h":2000},{"f":"media/clothing/08.jpg","t":"media/clothing/t/08.jpg","w":1110,"h":700},{"f":"media/clothing/09.jpg","t":"media/clothing/t/09.jpg","w":1026,"h":650},{"f":"media/clothing/10.jpg","t":"media/clothing/t/10.jpg","w":1200,"h":1200},{"f":"media/clothing/11.jpg","t":"media/clothing/t/11.jpg","w":1200,"h":1200},{"f":"media/clothing/12.jpg","t":"media/clothing/t/12.jpg","w":1200,"h":1200},{"f":"media/clothing/13.jpg","t":"media/clothing/t/13.jpg","w":1200,"h":1200},{"f":"media/clothing/14.jpg","t":"media/clothing/t/14.jpg","w":1200,"h":1200},{"f":"media/clothing/15.jpg","t":"media/clothing/t/15.jpg","w":2000,"h":1500},{"f":"media/clothing/16.jpg","t":"media/clothing/t/16.jpg","w":1500,"h":2000}]},{"name":"FONTS","slug":"fonts","items":[{"f":"media/fonts/00.jpg","t":"media/fonts/t/00.jpg","w":1294,"h":1302},{"f":"media/fonts/01.jpg","t":"media/fonts/t/01.jpg","w":1354,"h":1178}]},{"name":"GENERAL GRAPHIC ARTWORK","slug":"general-graphic-artwork","items":[{"f":"media/general-graphic-artwork/00.jpg","t":"media/general-graphic-artwork/t/00.jpg","w":1280,"h":720},{"f":"media/general-graphic-artwork/01.jpg","t":"media/general-graphic-artwork/t/01.jpg","w":2000,"h":1466},{"f":"media/general-graphic-artwork/02.jpg","t":"media/general-graphic-artwork/t/02.jpg","w":1280,"h":720},{"f":"media/general-graphic-artwork/03.jpg","t":"media/general-graphic-artwork/t/03.jpg","w":937,"h":2000},{"f":"media/general-graphic-artwork/04.jpg","t":"media/general-graphic-artwork/t/04.jpg","w":937,"h":2000},{"f":"media/general-graphic-artwork/05.jpg","t":"media/general-graphic-artwork/t/05.jpg","w":1472,"h":704},{"f":"media/general-graphic-artwork/06.jpg","t":"media/general-graphic-artwork/t/06.jpg","w":1168,"h":880},{"f":"media/general-graphic-artwork/07.jpg","t":"media/general-graphic-artwork/t/07.jpg","w":512,"h":512},{"f":"media/general-graphic-artwork/08.jpg","t":"media/general-graphic-artwork/t/08.jpg","w":512,"h":512},{"f":"media/general-graphic-artwork/09.jpg","t":"media/general-graphic-artwork/t/09.jpg","w":512,"h":512},{"f":"media/general-graphic-artwork/10.jpg","t":"media/general-graphic-artwork/t/10.jpg","w":512,"h":512},{"f":"media/general-graphic-artwork/11.jpg","t":"media/general-graphic-artwork/t/11.jpg","w":1920,"h":1080},{"f":"media/general-graphic-artwork/12.jpg","t":"media/general-graphic-artwork/t/12.jpg","w":1366,"h":768}]}],"singles":{"high-e":{"f":"media/misc/high-e.jpg","t":"media/misc/t/high-e.jpg","w":1800,"h":1013},"film-cover":{"f":"media/misc/film-cover.jpg","t":"media/misc/t/film-cover.jpg","w":1800,"h":1013},"morehouse-mcee":{"f":"media/misc/morehouse-mcee.jpg","t":"media/misc/t/morehouse-mcee.jpg","w":1146,"h":576},"college-work":{"f":"media/misc/college-work.jpg","t":"media/misc/t/college-work.jpg","w":1800,"h":1111},"stray":{"f":"media/misc/stray.jpg","t":"media/misc/t/stray.jpg","w":407,"h":585},"social":{"f":"media/misc/social.jpg","t":"media/misc/t/social.jpg","w":673,"h":454},"lookbooks":{"f":"media/misc/lookbooks.jpg","t":"media/misc/t/lookbooks.jpg","w":1800,"h":700},"storyboards":{"f":"media/misc/storyboards.jpg","t":"media/misc/t/storyboards.jpg","w":736,"h":920},"shotlist":{"f":"media/misc/shotlist.jpg","t":"media/misc/t/shotlist.jpg","w":1220,"h":560},"portrait":{"f":"media/misc/portrait.jpg","t":"media/misc/t/portrait.jpg","w":1800,"h":973},"sp-my-punk-ass-episodes-2-and-4":{"f":"media/misc/sp-my-punk-ass-episodes-2-and-4.jpg","t":"media/misc/t/sp-my-punk-ass-episodes-2-and-4.jpg","w":1800,"h":600},"sp-deserter":{"f":"media/misc/sp-deserter.jpg","t":"media/misc/t/sp-deserter.jpg","w":736,"h":489},"sp-passage-of-mutilation":{"f":"media/misc/sp-passage-of-mutilation.jpg","t":"media/misc/t/sp-passage-of-mutilation.jpg","w":1800,"h":894},"sp-kilonova":{"f":"media/misc/sp-kilonova.jpg","t":"media/misc/t/sp-kilonova.jpg","w":736,"h":920},"sp-concept-album":{"f":"media/misc/sp-concept-album.jpg","t":"media/misc/t/sp-concept-album.jpg","w":1800,"h":1125},"sp-wave":{"f":"media/misc/sp-wave.jpg","t":"media/misc/t/sp-wave.jpg","w":1199,"h":943}},"docs":{"CONCEPT_ALBUM_STORYBOARD_(1).pdf":"docs/CONCEPT_ALBUM_STORYBOARD.pdf","Various_Passage_of_Mutilation_Storyboards.pdf":"docs/Various_Passage_of_Mutilation_Storyboards.pdf","KITTY._Shot_List_-_Sheet1.pdf":"docs/KITTY._Shot_List_-_Sheet1.pdf","UCLA_Shooting_Prep_Assignment_-_08_05_23_compressed_(1).pdf":"docs/UCLA_Shooting_Prep_Assignment_-_08_05_23_compressed.pdf","TAKE_A_CHANCE._Shot_List_-_Sheet1.pdf":"docs/TAKE_A_CHANCE._Shot_List_-_Sheet1.pdf","MPA-PaperBagFINAL.pdf":"docs/MPA-PaperBagFINAL.pdf","MyPunkAss104Homewrecker.pdf":"docs/MyPunkAss104Homewrecker.pdf","Deserter__-_Rough_Draft_-_04_16_23.pdf":"docs/Deserter_-_Rough_Draft_-_04_16_23.pdf","Passage_of_Mutilation_-_Rough_Draft_-_02_21_24_(2).pdf":"docs/Passage_of_Mutilation_-_Rough_Draft_-_02_21_24.pdf","KilonovaBCFSubmission_(1).pdf":"docs/KilonovaBCFSubmission.pdf","Concept_Album_Revision_2_-_12_26_24_(3).pdf":"docs/Concept_Album_Revision_2_-_12_26_24.pdf","Wave_-_Rough_Draft_-_12_23_23.pdf":"docs/Wave_-_Rough_Draft_-_12_23_23.pdf","UCLA_Lookbook_Assignment_-_08_05_23.pdf":"docs/UCLA_Lookbook_Assignment_-_08_05_23.pdf","Concept_Album_Lookbook_(2).pdf":"docs/Concept_Album_Lookbook.pdf","WAVE_Lookbook_compressed.pdf":"docs/WAVE_Lookbook_compressed.pdf"},"sinners":["media/sinners/01.jpg","media/sinners/02.jpg","media/sinners/03.jpg","media/sinners/04.jpg","media/sinners/05.jpg","media/sinners/06.jpg","media/sinners/07.jpg","media/sinners/08.jpg","media/sinners/09.jpg","media/sinners/10.jpg","media/sinners/11.jpg","media/sinners/12.jpg","media/sinners/13.jpg","media/sinners/14.jpg","media/sinners/15.jpg","media/sinners/16.jpg","media/sinners/17.jpg"]};
+</script>
+<script>
+{
+const S=DATA.singles, D=DATA.docs;
+const vm=id=>'https://player.vimeo.com/video/'+id+'?autoplay=1&dnt=1';
+const yt=id=>'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const pretty=s=>s.toLowerCase().replace(/(^|[\s(“"&,.])([a-z])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\bAnd\b/g,'and').replace(/\bThe\b(?!^)/g,'the').replace(/^the/,'The').replace(/\bIn An\b/,'in an').replace(/’Ll/,'’ll').replace(/Malcolm and Co/,'Malcolm & Co').replace(/Salma G /,'Salma G. ');
+
+document.getElementById('heroImg').src=S.portrait.f;
+
+/* ---------- film ---------- */
+const CC='Commercial & Client',NS='Narrative & Shorts',EX='Experimental';
+const VT=h=>'https://i.vimeocdn.com/video/'+h+'-d_960';
+const YT=id=>'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
+const MC='Morehouse Center for Excellence in Education', MCR='Director / Editor / Cinematographer · 02/2025–05/2025';
+const FILMS=[
+ {c:EX,t:'In the End, It Will Blur Into One Image',cr:'Director / Writer / Editor · 03/2026',v:vm(1243051857),th:VT('2221468250-e66d6c4bc9518df321d6b49d562db215eab1b788809fbc99f5509d2a55e41376'),note:'An experimental film connecting punk rock and glitch aesthetics. When you live hard enough or feel deeply enough, the boundaries between things dissolve and what remains is one raw, overwhelming impression.'},
+ {c:EX,t:'Self Portraits',cr:'Director / Writer / Editor · 2026',v:vm(1243496323),th:VT('2233319933-6371f4eba0da11aeb046fb307fef36596399b293dc3ce148715f2f083d7a1446')},
+ {c:EX,t:'Their Puppet',cr:'Director / Writer / Editor · 2026',v:vm(1243497678),th:VT('2222034183-6f06eb350ae337d2539c897d5bc3048c6dbab66aba5c72660f7e2e24bf73779c')},
+ {c:EX,t:'Father and Son',cr:'Director / Writer / Editor · 2026',v:vm(1243497679),th:VT('2222034508-e582495b2cee644ee0ee732b1e09181f224a98eb26aa883e410d7ed5847f0e5a')},
+ {c:EX,t:'II. Transform',cr:'Director / Writer / Editor · 2023',v:vm(1243498272),th:VT('2222035390-ad64fb9900766321876e4efd25a83c2ae541816586591b922402105a1808703d')},
+ {c:EX,t:'I. Just Start',cr:'Director / Writer / Editor · 2023',v:vm(1243498202),th:VT('2233320127-8d0e31f071bccaf72133031cb6f51f4bf9f199d02718664080b376b47ba42b62')},
+ {c:NS,t:'High E',cr:'Gaffer / Script Supervisor / Assistant Editor / Assistant Camera / Boom Op. / Graphic Designer · 05/2026',th:'media/misc/high-e.jpg',note:'Not yet officially released.'},
+ {c:NS,t:'Elevator Pitch',cr:'Editor / Co-Writer · 04/2026',v:yt('wtEUUasp-xE'),th:YT('wtEUUasp-xE')},
+ {c:CC,g:MC,t:'Torch Talk Episode 3 Teaser Trailer',cr:MCR,v:vm(1243067952),th:VT('2233320232-fadae3739a9fbf617f18fe8ccecb4b1abfa84df4574eef986c5a0c129beea6b2')},
+ {c:CC,g:MC,t:'MCEE Class of 2025 Senior Retreat Recap',cr:MCR,v:vm(1243067912),th:VT('2233320051-671947f7b7c8cc35939c3ef700a69b430747b63063d7eb24246a63ac50e8a475')},
+ {c:CC,g:MC,t:'Torch Talk Episode 3 Motion Still',cr:MCR,mp4:'media/video/torch-talk-promo.mp4',th:'media/misc/torch-talk.jpg'},
+ {c:CC,g:MC,t:'MCEE Class of 2025',cr:MCR,v:vm(1243067910),th:VT('2221488835-7e4f1e70d9e9dc50c4170b6a6e81bd6faa8f1c8cfe3a73961dec8cc9a7c70fce')},
+ {c:CC,g:'STRAY Clothing',t:'The Strays Band Tee',cr:'Director / Editor / Cinematographer · 04/2024',v:vm(1243067951),th:VT('2233321564-ed3b4597f075c7c5152ea26514f3307ad65457456cb3badbb785c33ed0634cd4')},
+ {c:CC,g:'STRAY Clothing',t:'Take a Chance Tee',cr:'Director / Writer / Editor / Cinematographer · 04/2024',v:vm(1243067911),th:VT('2221490266-dd94e32631f992c80ff8fb87576762f43db5405e008ed66ec26ceab4b3bedbc4')},
+ {c:CC,g:'Social Media',t:'Secret Deodorant Berry Bright Promo',cr:'Editor · 11/2026',mp4:'media/video/secret-berry-bright.mp4',th:'media/misc/secret-berry-bright.jpg',vert:1,note:'For @destinyxrayne on Instagram.',link:'https://www.instagram.com/destinyxrayne/'},
+ {c:CC,g:'Social Media',t:'Indiana Jones and the Dial of Destiny Promo',cr:'Director / Editor · 2023',v:vm(1243497786),th:VT('2222034859-2aec8cbb58499477d43eda51a7431db94c57632160b44b7f7601ac9ebd73466f')},
+ {c:CC,g:'College Work',t:'Vertigo Remake',cr:'Editor · UC Berkeley assignment · 11/2025',v:yt('134eOT0tXbI'),th:YT('134eOT0tXbI')},
+ {c:CC,g:'College Work',t:"Skyline's ERC Solar Regatta Progress Update",cr:'Director / Editor / Cinematographer · 02/2024',v:vm(1243067909),th:VT('2233320329-c6a5c7f3370803e45c2c5b9247cb6162760ba82a0945f8b3bb68caa616df46d0')},
+ {c:CC,g:'College Work',t:'UCLA Summer Institute Footage',cr:'Cinematographer · 07/2023–08/2023',v:vm(1243067993),th:VT('2221490640-496b5209c80e0660fb9bc936e45c0530181f375d6f92bf6a60553f2a47f70afd')},
+ {c:CC,g:'College Work',t:"Sam's Card Spec Ad",cr:'Director / Editor · Skyline College assignment · 11/2022',v:vm(1243498216),th:VT('2222034857-f446030ebafec75f8700fb2536090cf60f546b1c338782564d14e52ab9791e2c')}
+];
+const CATS=['All',EX,NS,CC];
+const tabs=document.getElementById('tabs'),films=document.getElementById('films');
+tabs.innerHTML=CATS.map((c,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+const playIcon='<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4l14 8-14 8z"/></svg>';
+const cardHTML=(f,i)=>{
+  const playable=f.v||f.mp4;
+  return `<article class="film">
+    <button class="slate${playable?'':' off'}${f.th?' has-th':' title-card'}" data-i="${i}" ${playable?`aria-label="Play ${esc(f.t)}"`:'disabled'}>
+      ${f.th&&f.vert?`<img class="bg blur" src="${f.th}" alt="" loading="lazy"><img class="fg" src="${f.th}" alt="" loading="lazy">`:''}
+      ${f.th&&!f.vert?`<img class="bg" src="${f.th}" alt="" loading="lazy" onerror="this.parentNode.classList.replace('has-th','title-card');this.remove()">`:''}
+      <span class="t">${esc(f.t)}</span>
+      <span class="row"><span></span><span class="play">${playable?playIcon:'SOON'}</span></span>
+    </button>
+    <h3>${esc(f.t)}</h3>
+    <p class="cr">${esc(f.cr)}</p>
+    ${f.note?`<p class="note">${f.link?`<a href="${f.link}" target="_blank" rel="noopener">${esc(f.note)}</a>`:esc(f.note)}</p>`:''}
+  </article>`};
+function renderFilms(cat){
+  const cats=cat==='All'?[EX,NS,CC]:[cat];
+  films.innerHTML=cats.map(c=>{
+    let lastG=null,h=cat==='All'?`<h3 class="cat">${esc(c)}</h3>`:'';
+    FILMS.forEach((f,i)=>{if(f.c!==c)return;
+      if(f.g&&f.g!==lastG){h+=`<p class="grp">${esc(f.g)}</p>`;lastG=f.g}
+      h+=cardHTML(f,i)});
+    return h}).join('');
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;
+  tabs.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));renderFilms(b.dataset.c);});
+films.addEventListener('click',e=>{const b=e.target.closest('.slate');if(!b||b.disabled)return;
+  const f=FILMS[+b.dataset.i];const d=document.createElement('div');d.className='frame';
+  d.innerHTML=f.mp4?`<video src="${f.mp4}" controls autoplay playsinline></video>`
+    :`<iframe src="${f.v}" title="${esc(f.t)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+  b.replaceWith(d);});
+renderFilms('All');
+
+/* ---------- galleries ---------- */
+const card=(s,k,i)=>`<button class="series" data-k="${k}" data-i="${i}"><img loading="lazy" src="${s.items[0].t}" alt=""><span>${esc(pretty(s.name))}<small>${s.items.length} image${s.items.length>1?'s':''}</small></span></button>`;
+document.getElementById('photos').innerHTML=DATA.photos.map((s,i)=>card(s,'p',i)).join('');
+document.getElementById('designs').innerHTML=DATA.designs.map((s,i)=>card(s,'d',i)).join('');
+
+const reelItems=DATA.photos.flatMap(s=>s.items.slice(0,2)).filter(x=>x.w>x.h).slice(0,16);
+const frames=reelItems.map(x=>`<img src="${x.t}" alt="" loading="lazy">`).join('');
+document.getElementById('reel').innerHTML=frames+frames;
+
+const lb=document.getElementById('lb'),track=document.getElementById('lbTrack'),lbC=document.getElementById('lbC');
+let n=0;
+function openLB(s){
+  n=s.items.length;
+  document.getElementById('lbT').textContent=s.raw?s.name:pretty(s.name);
+  track.innerHTML=s.items.map((x,i)=>`<figure><img ${i<2?'':'loading="lazy"'} src="${x.f}" width="${x.w}" height="${x.h}" alt=""></figure>`).join('');
+  lbC.textContent='1 / '+n;
+  try{lb.showModal()}catch(e){lb.setAttribute('open','')}
+  track.scrollLeft=0;Z=1;TX=TY=0;img=null;track.classList.remove('zoomed');requestAnimationFrame(reset);
+}
+const cur=()=>Math.round(track.scrollLeft/track.clientWidth);
+/* zoom state for the current image */
+let Z=1,TX=0,TY=0,img=null;
+const zIn=document.getElementById('zIn'),zOut=document.getElementById('zOut'),zPct=document.getElementById('zPct');
+const MAXZ=5;
+function bounds(z){
+  if(!img)return[0,0];
+  const W=img.clientWidth,H=img.clientHeight,w=img.naturalWidth||W,h=img.naturalHeight||H;
+  const s=Math.min(W/w,H/h),cw=w*s,ch=h*s;
+  return[Math.max(0,(cw*z-W)/2),Math.max(0,(ch*z-H)/2)];
+}
+function apply(anim){
+  if(!img)return;
+  const[bx,by]=bounds(Z);TX=Math.max(-bx,Math.min(bx,TX));TY=Math.max(-by,Math.min(by,TY));
+  img.classList.toggle('anim',!!anim);
+  img.style.transform=Z>1?`translate(${TX}px,${TY}px) scale(${Z})`:'';
+  const on=Z>1.001;track.classList.toggle('zoomed',on);img.classList.toggle('on',on);
+  img.style.cursor=on?'':'zoom-in';
+  zPct.textContent=on?Math.round(Z*100)+'%':'Fit';zOut.disabled=!on;zIn.disabled=Z>=MAXZ;
+}
+function reset(){if(img){img.style.transform='';img.classList.remove('on','anim')}Z=1;TX=TY=0;track.classList.remove('zoomed');img=track.children[cur()]?.querySelector('img')||null;apply()}
+/* zoom to z keeping point (px,py), relative to the image centre, still */
+function zoomTo(z,px=0,py=0,anim=true){
+  img=img||track.children[cur()]?.querySelector('img');if(!img)return;
+  z=Math.max(1,Math.min(MAXZ,z));
+  TX=px-(px-TX)*(z/Z);TY=py-(py-TY)*(z/Z);Z=z;if(Z<=1.001){Z=1;TX=TY=0}apply(anim);
+}
+const centreOf=(e)=>{const r=img.getBoundingClientRect();return[e.clientX-(r.left+r.width/2)+TX,e.clientY-(r.top+r.height/2)+TY]};
+zIn.onclick=()=>zoomTo(Z*1.5);
+zOut.onclick=()=>zoomTo(Z/1.5);
+const go=d=>{reset();track.scrollTo({left:Math.max(0,Math.min(n-1,cur()+d))*track.clientWidth,behavior:'smooth'})};
+let scrollT;
+track.addEventListener('scroll',()=>{lbC.textContent=(cur()+1)+' / '+n;clearTimeout(scrollT);scrollT=setTimeout(()=>{const ni=track.children[cur()]?.querySelector('img');if(ni!==img)reset()},120)},{passive:true});
+document.getElementById('lbP').onclick=()=>go(-1);
+document.getElementById('lbN').onclick=()=>go(1);
+document.getElementById('lbX').onclick=()=>lb.close();
+lb.addEventListener('close',()=>{Z=1;TX=TY=0;track.classList.remove('zoomed');img=null});
+/* pointer: click to zoom, drag to pan, pinch to zoom */
+const pts=new Map();let moved=false,start=null,pinch=null;
+track.addEventListener('pointerdown',e=>{
+  const el=e.target.closest('img');if(!el)return;
+  if(el!==img){reset();img=el}
+  pts.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;
+  if(pts.size===1){start={x:e.clientX,y:e.clientY,tx:TX,ty:TY};if(Z>1){el.setPointerCapture(e.pointerId);el.classList.add('drag')}}
+  if(pts.size===2){const[a,b]=[...pts.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),z:Z};el.style.touchAction='none'}
+});
+track.addEventListener('pointermove',e=>{
+  if(!pts.has(e.pointerId)||!img)return;
+  pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pts.size===2&&pinch){const[a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);
+    const r=img.getBoundingClientRect(),mx=(a.x+b.x)/2-(r.left+r.width/2)+TX,my=(a.y+b.y)/2-(r.top+r.height/2)+TY;
+    zoomTo(pinch.z*d/pinch.d,mx,my,false);moved=true;e.preventDefault();return}
+  if(start&&Z>1){const dx=e.clientX-start.x,dy=e.clientY-start.y;if(Math.abs(dx)+Math.abs(dy)>3)moved=true;TX=start.tx+dx;TY=start.ty+dy;apply(false);e.preventDefault()}
+  else if(start&&Math.abs(e.clientX-start.x)>6)moved=true;
+});
+const up=e=>{
+  if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);
+  if(img)img.classList.remove('drag');
+  if(pts.size<2&&pinch){pinch=null;if(img)img.style.touchAction='';start=null;return}
+  if(pts.size===0){
+    if(!moved&&img&&e.type==='pointerup'&&e.target.closest('img')===img){
+      if(Z>1)zoomTo(1);else{const[px,py]=centreOf(e);zoomTo(2.5,px,py)}
+    }
+    start=null;
+  }
+};
+track.addEventListener('pointerup',up);track.addEventListener('pointercancel',up);
+/* trackpad pinch / ctrl+wheel */
+track.addEventListener('wheel',e=>{if(!e.ctrlKey)return;const el=e.target.closest('img');if(!el)return;e.preventDefault();if(el!==img){reset();img=el}
+  const[px,py]=centreOf(e);zoomTo(Z*Math.exp(-e.deltaY*0.01),px,py,false)},{passive:false});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);if(e.key==='+'||e.key==='=')zoomTo(Z*1.5);if(e.key==='-')zoomTo(Z/1.5);if(e.key==='0')zoomTo(1);});
+document.addEventListener('click',e=>{const b=e.target.closest('.series');if(!b)return;openLB((b.dataset.k==='p'?DATA.photos:DATA.designs)[+b.dataset.i]);});
+
+/* ---------- sinners deck ---------- */
+const deck=document.getElementById('deck'),dkC=document.getElementById('dkC');
+const SLIDES=DATA.sinners.map(f=>({f,w:1600,h:900}));
+deck.innerHTML=SLIDES.map((s,i)=>`<button data-s="${i}" aria-label="Open slide ${i+1}"><img ${i<2?'':'loading="lazy"'} src="${s.f.replace('sinners/','sinners/t/')}" alt="Sinners pitch deck, slide ${i+1}"></button>`).join('');
+const slideW=()=>deck.firstElementChild.getBoundingClientRect().width+16;
+const dcur=()=>Math.round(deck.scrollLeft/slideW());
+deck.addEventListener('scroll',()=>{dkC.textContent=(Math.min(SLIDES.length-1,dcur())+1)+' / '+SLIDES.length},{passive:true});
+document.getElementById('dkP').onclick=()=>deck.scrollTo({left:(dcur()-1)*slideW(),behavior:'smooth'});
+document.getElementById('dkN').onclick=()=>deck.scrollTo({left:(dcur()+1)*slideW(),behavior:'smooth'});
+deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();document.getElementById('dkN').click()}if(e.key==='ArrowLeft'){e.preventDefault();document.getElementById('dkP').click()}});
+deck.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;openLB({name:'Sinners pitch deck',raw:1,items:SLIDES});requestAnimationFrame(()=>{track.scrollLeft=(+b.dataset.s)*track.clientWidth;reset()});});
+
+/* ---------- writing ---------- */
+const doc=k=>D[k]||'#';
+const SCRIPTS=[
+ {t:'Concept Album',d:'12/2025',img:'sp-concept-album',eps:[{l:'Convinced a famous rock star’s sudden disappearance is a call for help hidden in her new album, a fan embarks on a journey across Los Angeles to find her, unaware that both the mystery and his journey are built on his own escalating psychosis.',pdf:'Concept_Album_Revision_2_-_12_26_24_(3).pdf'}]},
+ {t:'Passage of Mutilation',d:'02/2024',img:'sp-passage-of-mutilation',eps:[{l:'Facing a terminal illness, a young frontier woman attempts to cheat death by becoming a brutal vigilante, only to realize her bloody crusade has turned her into the very grim reaper she sought to outrun.',pdf:'Passage_of_Mutilation_-_Rough_Draft_-_02_21_24_(2).pdf'}]},
+ {t:'My Punk Ass',d:'Episodes 2 & 4 · 2026',img:'sp-my-punk-ass-episodes-2-and-4',eps:[
+   {e:'Episode 2',l:'To avoid prison for stealing over a thousand dollars in snacks and goods, a paper-bag-masked serial shoplifter agrees to act as an assassin for Target asset protection to eliminate a rival thief.',pdf:'MPA-PaperBagFINAL.pdf'},
+   {e:'Episode 4',l:'After making a copy of a client’s house key while dog-walking, a punk breaks in to steal valuables, only to stumble into his girlfriend’s wealthy right-wing household and realize she isn’t the rebellious punk he thought she was.',pdf:'MyPunkAss104Homewrecker.pdf'}]},
+ {t:'Wave',d:'12/2023',img:'sp-wave',eps:[{l:'After running away from home, an overwhelmed teenager finds refuge in an enchanted forest among a group of masked lost souls, forcing him to choose between returning to his harsh real life or sailing into the unknown forever.',pdf:'Wave_-_Rough_Draft_-_12_23_23.pdf'}]},
+ {t:'Deserter',d:'04/2023',img:'sp-deserter',eps:[{l:'During the American Civil War, an opportunistic con man runs a lucrative bounty-enlistment scam, until a traumatic battlefield encounter inspires a moral awakening that pits him against his greedy accomplices.',pdf:'Deserter__-_Rough_Draft_-_04_16_23.pdf'}]},
+ {t:'Kilonova',d:'2022',img:'sp-kilonova',eps:[{l:'In a vibrant futuristic city, a chaotic shootout drives a police officer to murder her own colleagues to save her bounty hunter husband, forcing him to take the fall for her crimes.',pdf:'KilonovaBCFSubmission_(1).pdf'}]}
+];
+document.getElementById('scripts').innerHTML=SCRIPTS.map(s=>`<article class="script">
+  <img loading="lazy" src="${S[s.img]?S[s.img].t:''}" alt="">
+  <div class="body"><b>${esc(s.t)}</b><em>Screenplay · ${esc(s.d)}</em>
+  ${s.eps.map(e=>`${e.e?`<span class="ep">${esc(e.e)}</span>`:''}<p>${esc(e.l)}</p>`).join('')}
+  <div class="links">${s.eps.map(e=>`<a class="btn ghost" href="${doc(e.pdf)}" target="_blank" rel="noopener">Read ${e.e?esc(e.e.replace('Episode','Ep.')):'script'} ↗</a>`).join('')}</div></div>
+</article>`).join('');
+
+const PREP=[
+ {t:'Lookbooks',img:'lookbooks',items:[
+   ['Concept Album lookbook · 02/2024','Concept_Album_Lookbook_(2).pdf'],
+   ['Wave lookbook · 12/2023','WAVE_Lookbook_compressed.pdf'],
+   ['UCLA lookbook assignment · 08/2023','UCLA_Lookbook_Assignment_-_08_05_23.pdf'],
+   ['Passage of Mutilation: Death’s Curse board · 2026','https://www.pinterest.com/malcolmfilms/passage-of-mutilation/deaths-curse/'],
+   ['Passage of Mutilation: Nyla Nekane board · 2026','https://www.pinterest.com/malcolmfilms/nyla-nekane/']]},
+ {t:'Storyboards',img:'storyboards',items:[
+   ['Concept Album complete storyboard · 12/2025','CONCEPT_ALBUM_STORYBOARD_(1).pdf'],
+   ['Passage of Mutilation, various storyboards · 2025–26','Various_Passage_of_Mutilation_Storyboards.pdf']]},
+ {t:'Shot lists',img:'shotlist',items:[
+   ['‘Kitty.’ ad for STRAY · 04/2024','KITTY._Shot_List_-_Sheet1.pdf'],
+   ['‘Take a Chance’ ad for STRAY · 04/2024','TAKE_A_CHANCE._Shot_List_-_Sheet1.pdf'],
+   ['UCLA shooting prep assignment · 08/2023','UCLA_Shooting_Prep_Assignment_-_08_05_23_compressed_(1).pdf']]}
+];
+document.getElementById('prep').innerHTML=PREP.map(p=>`<div class="doc">
+  <img loading="lazy" src="${S[p.img]?S[p.img].t:''}" alt=""><h3>${esc(p.t)}</h3>
+  <ul>${p.items.map(([l,f])=>`<li><a href="${f.startsWith('http')?f:doc(f)}" target="_blank" rel="noopener"><span>${esc(l)}</span><span>${f.startsWith('http')?'Pinterest ↗':'PDF ↗'}</span></a></li>`).join('')}</ul>
+</div>`).join('');
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
