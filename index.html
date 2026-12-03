@@ -174,6 +174,20 @@ dialog::backdrop{background:rgba(0,0,0,.8)}
 .lb-track.zoomed img.on{cursor:grab;touch-action:none}
 .lb-track.zoomed img.on.drag{cursor:grabbing}
 .lb-track img.anim{transition:transform .25s ease}
+.lb-act{display:flex;align-items:center;gap:10px}
+.lb-gbtn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line,rgba(255,255,255,.2));background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.lb-gbtn:hover{background:rgba(255,255,255,.08)}
+.lb-gbtn .gi{width:14px;height:14px;background:linear-gradient(currentColor,currentColor) 0 0/6px 6px no-repeat,linear-gradient(currentColor,currentColor) 100% 0/6px 6px no-repeat,linear-gradient(currentColor,currentColor) 0 100%/6px 6px no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/6px 6px no-repeat}
+.lb-gbtn[aria-pressed="true"] .gi{background:linear-gradient(currentColor,currentColor) 0 50%/14px 8px no-repeat}
+.lb-grid{height:calc(100dvh - 150px);overflow-y:auto;overscroll-behavior:contain;padding:4px max(4vw,16px) 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;align-content:start}
+.lb-grid[hidden]{display:none}
+.lb-grid button{all:unset;cursor:pointer;display:block;aspect-ratio:1;overflow:hidden;border-radius:6px;background:#111;position:relative;outline-offset:3px}
+.lb-grid button:focus-visible{outline:2px solid currentColor}
+.lb-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease,opacity .3s}
+.lb-grid button:hover img{transform:scale(1.04)}
+.lb-grid button.cur::after{content:"";position:absolute;inset:0;border:3px solid #ff5a4e;border-radius:6px}
+#lb.gridmode .lb-track,#lb.gridmode .lb-nav{display:none}
+@media(max-width:600px){.lb-grid{grid-template-columns:repeat(3,1fr);gap:6px}.lb-gbtn{padding:0 10px}}
 .ico{min-width:48px;min-height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
 .ico:hover{border-color:var(--dim)}
 
@@ -466,8 +480,9 @@ html.intro-on,html.intro-on body{overflow:hidden}
 <footer><div class="wrap">© <span id="yr"></span> Malcolm Xavier Goodman <button class="replay" id="replayIntro">Replay the intro</button></div></footer>
 
 <dialog id="lb" aria-label="Gallery">
-  <div class="lb-top"><div><h3 id="lbT"></h3><div class="lb-count" id="lbC"></div></div><button class="ico" id="lbX" aria-label="Close">✕</button></div>
+  <div class="lb-top"><div><h3 id="lbT"></h3><div class="lb-count" id="lbC"></div></div><div class="lb-act"><button class="lb-gbtn" id="lbG" aria-pressed="false"><span class="gi" aria-hidden="true"></span><span id="lbGl">Grid</span></button><button class="ico" id="lbX" aria-label="Close">✕</button></div></div>
   <div class="lb-track" id="lbTrack"></div>
+  <div class="lb-grid" id="lbGrid" hidden></div>
   <div class="lb-nav"><button class="ico" id="lbP" aria-label="Previous">←</button><span class="zoom"><button class="ico" id="zOut" aria-label="Zoom out">−</button><span id="zPct" aria-live="polite">Fit</span><button class="ico" id="zIn" aria-label="Zoom in">+</button></span><button class="ico" id="lbN" aria-label="Next">→</button></div>
 </dialog>
 
@@ -556,9 +571,9 @@ const frames=reelItems.map(x=>`<img src="${x.t}" alt="" loading="lazy">`).join('
 document.getElementById('reel').innerHTML=frames+frames;
 
 const lb=document.getElementById('lb'),track=document.getElementById('lbTrack'),lbC=document.getElementById('lbC');
-let n=0;
+let n=0,lbItems=[],lbIdx=0;
 function openLB(s){
-  n=s.items.length;
+  n=s.items.length;lbItems=s.items;setGrid(false);
   document.getElementById('lbT').textContent=s.raw?s.name:pretty(s.name);
   track.innerHTML=s.items.map((x,i)=>`<figure><img ${i<2?'':'loading="lazy"'} src="${x.f}" width="${x.w}" height="${x.h}" alt=""></figure>`).join('');
   lbC.textContent='1 / '+n;
@@ -601,6 +616,21 @@ track.addEventListener('scroll',()=>{lbC.textContent=(cur()+1)+' / '+n;clearTime
 document.getElementById('lbP').onclick=()=>go(-1);
 document.getElementById('lbN').onclick=()=>go(1);
 document.getElementById('lbX').onclick=()=>lb.close();
+const lbGrid=document.getElementById('lbGrid'),lbG=document.getElementById('lbG'),lbGl=document.getElementById('lbGl');
+function setGrid(on,idx){
+  const c0=lb.classList.contains('gridmode')?0:(cur()||0);
+  lb.classList.toggle('gridmode',on);lbGrid.hidden=!on;lbG.setAttribute('aria-pressed',on);lbGl.textContent=on?'Carousel':'Grid';
+  if(on){
+    reset();const c=c0;lbIdx=c;
+    lbGrid.innerHTML=lbItems.map((x,i)=>`<button data-i="${i}" class="${i===c?'cur':''}" aria-label="View image ${i+1} of ${n}"><img loading="lazy" src="${x.t||x.f}" alt=""></button>`).join('');
+    lbC.textContent=n+' images';
+    requestAnimationFrame(()=>{const b=lbGrid.children[c];if(b){b.scrollIntoView({block:'nearest'});b.focus({preventScroll:true})}});
+  }else if(idx!=null){
+    requestAnimationFrame(()=>{track.scrollLeft=idx*track.clientWidth;lbC.textContent=(idx+1)+' / '+n;reset()});
+  }else{lbC.textContent=(cur()+1)+' / '+n}
+}
+lbG.onclick=()=>{const g=lb.classList.contains('gridmode');setGrid(!g,g?lbIdx:null)};
+lbGrid.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b)setGrid(false,+b.dataset.i)});
 lb.addEventListener('close',()=>{Z=1;TX=TY=0;track.classList.remove('zoomed');img=null});
 /* pointer: click to zoom, drag to pan, pinch to zoom */
 const pts=new Map();let moved=false,start=null,pinch=null;
@@ -635,7 +665,7 @@ track.addEventListener('pointerup',up);track.addEventListener('pointercancel',up
 /* trackpad pinch / ctrl+wheel */
 track.addEventListener('wheel',e=>{if(!e.ctrlKey)return;const el=e.target.closest('img');if(!el)return;e.preventDefault();if(el!==img){reset();img=el}
   const[px,py]=centreOf(e);zoomTo(Z*Math.exp(-e.deltaY*0.01),px,py,false)},{passive:false});
-lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);if(e.key==='+'||e.key==='=')zoomTo(Z*1.5);if(e.key==='-')zoomTo(Z/1.5);if(e.key==='0')zoomTo(1);});
+lb.addEventListener('keydown',e=>{if(e.key==='g'||e.key==='G'){lbG.click();return}if(lb.classList.contains('gridmode'))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);if(e.key==='+'||e.key==='=')zoomTo(Z*1.5);if(e.key==='-')zoomTo(Z/1.5);if(e.key==='0')zoomTo(1);});
 document.addEventListener('click',e=>{const b=e.target.closest('.series');if(!b)return;openLB((b.dataset.k==='p'?DATA.photos:DATA.designs)[+b.dataset.i]);});
 
 /* ---------- sinners deck ---------- */
